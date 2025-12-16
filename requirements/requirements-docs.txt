@@ -109,7 +109,7 @@ platformdirs==4.0.0
     #   mkdocs
     #   mkdocs-get-deps
     #   mkdocstrings
-pymdown-extensions==10.4
+pymdown-extensions==10.16.1
     # via
     #   hatch.envs.docs
     #   mkdocstrings
